@@ -1,5 +1,10 @@
 # Nupplo Live-Scanner
 
+> **Hinweis:** Der eigenständige Live-Scanner wird nicht mehr weiterentwickelt.
+> Live-Scan steckt jetzt direkt in den Nupplo-Apps für iPhone, iPad, Mac und Windows –
+> alles Weitere auf [nupplo.com](https://nupplo.com). Dieses Repo bleibt als Archiv lesbar,
+> bestehende Fassungen laufen weiter, bekommen aber keine Updates mehr.
+
 Ein kleines Fenster, das über allem liegt. Rahmen um die Figur ziehen,
 fertig – der Treffer steht mit Nummer, Ø-Preisen und „habt ihr schon" da,
 und auf Knopfdruck landet er in der Sammlung, auf der Wunschliste oder auf
